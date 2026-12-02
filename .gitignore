@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+brain_tumor_runs/
+Dataset/
+*.keras

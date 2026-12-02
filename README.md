@@ -34,13 +34,15 @@ MobileNetV2 achieved higher validation tumour recall and had a shorter recorded 
 
 These figures come from the run documented in the Interim Progress Report. The saved configuration, split manifest, and checkpoint are needed to reproduce the exact run.
 
+![ResNet50 confusion matrix showing 614 true negatives, 13 false positives, 31 false negatives and 763 true positives](results/resnet50-test-confusion-matrix.png)
+
 ## 4. Set up and run in VS Code
 
 These commands are for the project once `brain_tumor_pipeline.py` has been added. Open the project folder in VS Code, select **Terminal → New Terminal**, and run the following in PowerShell with Python 3.11 installed.
 
 ```powershell
 py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install "tensorflow>=2.16,<3" kagglehub numpy pandas scikit-learn pillow matplotlib streamlit
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 Download and extract the dataset. Replace the example path below with your extracted dataset folder. Run the audit and split first:
@@ -54,7 +56,6 @@ Run the same command without `--split-only` to train and evaluate the models. Th
 ## 5. Follow project progress
 
 - `main` holds the project overview and code ready for review.
-- `proposed-meth` is the planned branch for methodology changes and experiment outputs.
 - Commit changes from VS Code as the work progresses. Use GitHub releases to identify submitted versions once they are ready.
 
 ## 6. Limitations and next steps
